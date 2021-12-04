@@ -1,0 +1,1 @@
+TODO here will be detailed documentation on the architecture of the site, how cookies are generated and stored for users, and general data communication between the frontend and backend.
