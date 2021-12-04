@@ -1,0 +1,1 @@
+TODO here will be a descriptive list of the types of data collection performed on the site, how they work, and reasons why a user should be aware of prevalence across the internet.
